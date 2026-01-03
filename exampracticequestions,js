@@ -1,0 +1,158 @@
+// Question 1: Salary Increment (map)
+
+/*Story:
+A software house stores monthly salaries of its junior developers in an array.
+The management decides to increase every salary by 10%.
+Task:
+Write a JavaScript program using map() to create a new array that contains the updated salaries.
+Input Example:
+[30000, 40000, 50000]
+Expected Output:
+[33000, 44000, 55000]
+*/
+
+const salaries = [30000, 40000, 50000];
+
+const updatedSalaries = salaries.map(salary => salary + salary * 0.10);
+
+console.log(updatedSalaries);
+
+
+
+// Question 2: Passing Students (filter)
+
+/*Story:
+A university stores marks of students in an array.
+Only students who score 50 or above are considered pass.
+Task:
+Write a JavaScript program using filter() to get a new array of passing marks.
+Input Example:
+[35, 60, 45, 80, 90]
+Expected Output:
+[60, 80, 90]
+*/
+
+const marks1 = [35, 60, 45, 80, 90];
+
+const passingMarks = marks1.filter(mark => mark >= 50);
+
+console.log(passingMarks);
+
+
+
+// Question 3: Total Electricity Bill (reduce)
+
+/*Story:
+A household receives multiple electricity bills for different months.
+They want to calculate the total amount to be paid.
+Task:
+Write a JavaScript program using reduce() to calculate the total bill.
+Input Example:
+[2500, 3200, 1800, 4000]
+Expected Output:
+11500
+*/
+
+const bills = [2500, 3200, 1800, 4000];
+
+const totalBill = bills.reduce((sum, bill) => sum + bill, 0);
+
+console.log(totalBill);
+
+
+
+// Question 4: Grace Marks System (filter + map)
+
+/*Story:
+A college gives 5 grace marks to students who have passed the exam.
+Task:
+1. Use filter() to select students who scored 50 or more.
+2. Use map() to add 5 grace marks to each passing student.
+Input Example:
+[45, 55, 70, 30, 80]
+Expected Output:
+[60, 75, 85]
+*/
+
+const marks2 = [45, 55, 70, 30, 80];
+
+const passedStudents = marks2.filter(mark => mark >= 50);
+
+const finalMarks = passedStudents.map(mark => mark + 5);
+
+console.log(finalMarks);
+
+
+
+// Question 5: Online Shopping Cart (map + reduce)
+
+/*Story:
+An online store stores prices of items added to a cart.
+A fixed tax of 10% is applied to every item, and then the final bill is calculated.
+Task:
+1. Use map() to add 10% tax to each item.
+2. Use reduce() to calculate the total bill.
+Input Example:
+[1000, 2000, 500]
+Expected Output:
+3850
+*/
+
+const prices = [1000, 2000, 500];
+
+const pricesWithTax = prices.map(price => price + price * 0.10);
+
+const totalAmount = pricesWithTax.reduce((sum, price) => sum + price, 0);
+
+console.log(totalAmount);
+
+
+
+// Question 6: Scholarship Eligibility (filter + reduce)
+
+/*Story:
+A university offers scholarships to students who score 80 or above.
+The finance department wants to know the total marks of eligible students.
+Task:
+1. Use filter() to select marks ≥ 80.
+2. Use reduce() to calculate the total marks.
+Input Example:
+[65, 82, 90, 75, 88]
+Expected Output:
+260
+*/
+
+const marks3 = [65, 82, 90, 75, 88];
+
+const eligibleMarks = marks3.filter(mark => mark >= 80);
+
+const totalEligibleMarks = eligibleMarks.reduce((sum, mark) => sum + mark, 0);
+
+console.log(totalEligibleMarks);
+
+
+
+// Question 7: Complete Pipeline (filter + map + reduce)
+
+/*Story:
+A factory records daily production units.
+• Units less than 50 are rejected.
+• Approved units get +10 bonus units.
+• Management wants the total final production.
+Task:
+Use filter(), map(), and reduce().
+Input Example:
+[40, 60, 80, 30, 70]
+Expected Output:
+240
+*/
+
+const productionUnits = [40, 60, 80, 30, 70];
+
+const approvedUnits = productionUnits.filter(unit => unit >= 50);
+
+const bonusAddedUnits = approvedUnits.map(unit => unit + 10);
+
+const totalProduction = bonusAddedUnits.reduce((sum, unit) => sum + unit, 0);
+
+console.log(totalProduction);
